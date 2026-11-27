@@ -1,6 +1,6 @@
 {
-  "version": "1.8.0",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.0/LimoTech-Setup-1.8.0.exe",
-  "sha256": "ef8ebf557685ba63cdb4410d6d99e93272ae1e0bf39b6ca6c0f17cfbd0b46ca6",
-  "notes": "LimoTech 1.8.0 adds automatic updates. This installs over the previous version and keeps your data and invoice numbers."
+  "version": "1.8.1",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.1/LimoTech-Setup-1.8.1.exe",
+  "sha256": "e13924a98800e0560fa52b60f38806a487130c8d4aec048dc22da2506cc22ec1",
+  "notes": "Private Vehicles search now suggests matching companies and plates as you type. Sync loads the full fleet (all companies and vehicles). This installs over the previous version and keeps your data and invoice numbers."
 }
