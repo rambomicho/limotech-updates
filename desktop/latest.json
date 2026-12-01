@@ -1,6 +1,6 @@
 {
-  "version": "1.8.1",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.1/LimoTech-Setup-1.8.1.exe",
-  "sha256": "e13924a98800e0560fa52b60f38806a487130c8d4aec048dc22da2506cc22ec1",
-  "notes": "Private Vehicles search now suggests matching companies and plates as you type. Sync loads the full fleet (all companies and vehicles). This installs over the previous version and keeps your data and invoice numbers."
+  "version": "1.8.2",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.2/LimoTech-Setup-1.8.2.exe",
+  "sha256": "16fe8ee3be924ecf92d54068e0c979d9cfb9c0f1b937826d602f5bc2c20fdbeb",
+  "notes": "LimoTech 1.8.2. Each car now has a VIN and an Attestation number (Drivers \u2192 profile \u2192 Vehicle, and in Edit). The first time 1.8.2 starts on a computer that already has cars, it fills them once from the registry list for cars 1\u201395 (empty fields only; nothing else is changed). A copy of the database is saved as limotech.db.bak-v3. This installs over the previous version and keeps your data and invoice numbers. A brand-new install starts with an empty Drivers list; after you import the master Excel, VIN and Attestation are filled the same way."
 }
