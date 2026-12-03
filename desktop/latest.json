@@ -1,6 +1,6 @@
 {
-  "version": "1.8.3",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.3/LimoTech-Setup-1.8.3.exe",
-  "sha256": "b1ee0fa1fe80e3fbbe1d2cc65f633ad136511018c32f280b48193c5583afc82f",
-  "notes": "LimoTech 1.8.3. Fixes the error that could appear after an update (Failed to load Python DLL). This installs over the previous version and keeps your data and invoice numbers."
+  "version": "1.8.4",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.4/LimoTech-Setup-1.8.4.exe",
+  "sha256": "9bc3f2b6250da42fc6f77eaed6a3174d9dc5f9a335e2a34e9ce50c26856889b4",
+  "notes": "LimoTech 1.8.4. V\u00e9hicules priv\u00e9s now keeps you signed in on this PC until you press Sign out. Manage employee logins now has Change password, Disable/Enable and Delete; deleting a login keeps the vehicles and payments that person recorded. This installs over the previous version and keeps your data and invoice numbers."
 }
