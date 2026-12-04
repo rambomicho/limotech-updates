@@ -1,6 +1,6 @@
 {
-  "version": "1.8.5",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.5/LimoTech-Setup-1.8.5.exe",
-  "sha256": "16b77dae4dd75a81b854103b2bf5013b496ab229ed436a683503304f463ca8ba",
-  "notes": "LimoTech 1.8.5 is in English throughout. The section formerly labelled V\u00e9hicules priv\u00e9s is now called Private Vehicles (the left-bar name, titles, Settings, and new Excel/PDF exports). This installs over the previous version and keeps your data and invoice numbers. Files already saved under Documents\\LimoTech Statements\\V\u00e9hicules priv\u00e9s\\ stay there; new exports go to Documents\\LimoTech Statements\\Private Vehicles\\."
+  "version": "1.8.6",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.6/LimoTech-Setup-1.8.6.exe",
+  "sha256": "d3199555cd0df068c5cee7198b9a67a490e79ba4dfd1a22bc33cb377e1efb107",
+  "notes": "LimoTech 1.8.6. Private Vehicles can upload a company's credit card, deposit authorization, or cheque photo to the live service. This installs over the previous version and keeps your data and invoice numbers."
 }
