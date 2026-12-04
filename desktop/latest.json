@@ -1,6 +1,6 @@
 {
-  "version": "1.8.4",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.4/LimoTech-Setup-1.8.4.exe",
-  "sha256": "9bc3f2b6250da42fc6f77eaed6a3174d9dc5f9a335e2a34e9ce50c26856889b4",
-  "notes": "LimoTech 1.8.4. V\u00e9hicules priv\u00e9s now keeps you signed in on this PC until you press Sign out. Manage employee logins now has Change password, Disable/Enable and Delete; deleting a login keeps the vehicles and payments that person recorded. This installs over the previous version and keeps your data and invoice numbers."
+  "version": "1.8.5",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.5/LimoTech-Setup-1.8.5.exe",
+  "sha256": "16b77dae4dd75a81b854103b2bf5013b496ab229ed436a683503304f463ca8ba",
+  "notes": "LimoTech 1.8.5 is in English throughout. The section formerly labelled V\u00e9hicules priv\u00e9s is now called Private Vehicles (the left-bar name, titles, Settings, and new Excel/PDF exports). This installs over the previous version and keeps your data and invoice numbers. Files already saved under Documents\\LimoTech Statements\\V\u00e9hicules priv\u00e9s\\ stay there; new exports go to Documents\\LimoTech Statements\\Private Vehicles\\."
 }
