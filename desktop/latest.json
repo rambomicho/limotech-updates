@@ -1,6 +1,6 @@
 {
-  "version": "1.8.6",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.6/LimoTech-Setup-1.8.6.exe",
-  "sha256": "d3199555cd0df068c5cee7198b9a67a490e79ba4dfd1a22bc33cb377e1efb107",
-  "notes": "LimoTech 1.8.6. Private Vehicles can upload a company's credit card, deposit authorization, or cheque photo to the live service. This installs over the previous version and keeps your data and invoice numbers."
+  "version": "1.8.7",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.7/LimoTech-Setup-1.8.7.exe",
+  "sha256": "30a3f070d7a28d5289438f18bd2d2f199cb35af1749b554f6df09f20723d7279",
+  "notes": "LimoTech 1.8.7. After you Generate a month and Export summary to Excel, the Summary sheet prints on at most 3 landscape letter pages. The trip-log sheet is one page wide and as many pages tall as needed, so the text stays readable. This installs over the previous version and keeps your data and invoice numbers."
 }
