@@ -1,6 +1,6 @@
 {
-  "version": "1.8.9",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.9/LimoTech-Setup-1.8.9.exe",
-  "sha256": "2501483baf995965ecc89e316c6352ac3d59cc8b71411cb9a3e4989d60d5dd1b",
-  "notes": "LimoTech 1.8.9. Fixes Plate history when searching by Company, which showed \"Could not load the history. Not Found\". This installs over the previous version and keeps your data and invoice numbers."
+  "version": "1.9.0",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.9.0/LimoTech-Setup-1.9.0.exe",
+  "sha256": "ed8d568ea6c6dc57541fa44becca02a5b60e63da6961d059e120c26852c911b8",
+  "notes": "Excel exports from Private Vehicles, Plate history and Payments report now save to your Downloads folder."
 }
