@@ -1,6 +1,6 @@
 {
-  "version": "1.8.8",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.8/LimoTech-Setup-1.8.8.exe",
-  "sha256": "ce5d5ca5f89e2e7fa94d2415abca3acf98f921a398cdf8f45936515da6f844ee",
-  "notes": "LimoTech 1.8.8. Payments report: previous/next arrows, totals by day or by week, no overdue section, and a setting for the monthly automatic email (sent by the server once that is set up). This installs over the previous version and keeps your data and invoice numbers."
+  "version": "1.8.9",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.8.9/LimoTech-Setup-1.8.9.exe",
+  "sha256": "2501483baf995965ecc89e316c6352ac3d59cc8b71411cb9a3e4989d60d5dd1b",
+  "notes": "LimoTech 1.8.9. Fixes Plate history when searching by Company, which showed \"Could not load the history. Not Found\". This installs over the previous version and keeps your data and invoice numbers."
 }
