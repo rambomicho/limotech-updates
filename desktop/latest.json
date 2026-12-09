@@ -1,6 +1,6 @@
 {
-  "version": "1.10.2",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.10.2/LimoTech-Setup-1.10.2.exe",
-  "sha256": "9751289f20294c720e006f84ec00c6853c9270a4b430dd32a96e3d2d26b957f7",
-  "notes": "Company billing: you can now enter trips by hand instead of importing a file; totals and taxes calculate automatically. The import also accepts .csv files."
+  "version": "1.10.3",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.10.3/LimoTech-Setup-1.10.3.exe",
+  "sha256": "34c4de74c80a32f0b3a5216dbf068c7935dd1a695744498c76137c08ce0dc827",
+  "notes": "Company billing: new 'Enter number of trips' option. Type how many trips and the amount, taxes and invoice are calculated for you."
 }
