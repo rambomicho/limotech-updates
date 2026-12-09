@@ -1,6 +1,6 @@
 {
-  "version": "1.10.0",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.10.0/LimoTech-Setup-1.10.0.exe",
-  "sha256": "667b4c712185978ed2bed505b90d0ad63336647dd0aefa7bef80617fed5cd852",
-  "notes": "LimoTech 1.10.0. New Company billing: make a company's monthly invoice from its trip sheet (with plates), email it, and mark it as paid. Installs over the previous version and keeps your data and invoice numbers."
+  "version": "1.10.1",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.10.1/LimoTech-Setup-1.10.1.exe",
+  "sha256": "8a854ce10fadf505808f3187f7db385d508df6cf8332cf7e4b2ce436353fe547",
+  "notes": "LimoTech 1.10.1. Company billing: a paid company invoice now gets its own receipt number (LTT0001, LTT0002, \u2026), never reused, and an invoice can be marked paid only once. Installs over the previous version and keeps your data and invoice numbers."
 }
