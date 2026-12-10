@@ -1,6 +1,6 @@
 {
-  "version": "1.12.0",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.12.0/LimoTech-Setup-1.12.0.exe",
-  "sha256": "f280194062dfca543bd2aa9b2565eaeebe62c1f4e9ca84c6046cd37128acbec5",
-  "notes": "Google Drive backup of the monthly statements (Settings \u2192 Google Drive backup) and new \ud83d\udcca Statistics tab: compare months and years for LimoTech drivers, with Import past months (several Fraxion files at once). Private vehicles side shows company billing for now. Installs over the previous version and keeps your data and invoice numbers."
+  "version": "1.13.0",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.13.0/LimoTech-Setup-1.13.0.exe",
+  "sha256": "51b728517881aa8c740f1d162195a38260e6569f094003694f0580f45cfda77a",
+  "notes": "Expenses & Accounting \u2014 expenses with receipts, optional bank CSV import read only on this PC, quarterly GST/QST summary, profit with estimated tax rate, accountant package"
 }
