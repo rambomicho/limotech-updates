@@ -1,6 +1,6 @@
 {
-  "version": "1.13.0",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.13.0/LimoTech-Setup-1.13.0.exe",
-  "sha256": "51b728517881aa8c740f1d162195a38260e6569f094003694f0580f45cfda77a",
-  "notes": "Expenses & Accounting \u2014 expenses with receipts, optional bank CSV import read only on this PC, quarterly GST/QST summary, profit with estimated tax rate, accountant package"
+  "version": "1.14.0",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.14.0/LimoTech-Setup-1.14.0.exe",
+  "sha256": "f23cdd5470e6737b6d4cba165f4137c7effcde1938f6ec1fa3d12b8a4040e638",
+  "notes": "Statistics: Private vehicles plate payments by month and year, top companies and plates, same-period year comparison, Excel export (kept separate from LimoTech drivers and company billing)"
 }
