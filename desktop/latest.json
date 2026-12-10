@@ -1,6 +1,6 @@
 {
-  "version": "1.10.3",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.10.3/LimoTech-Setup-1.10.3.exe",
-  "sha256": "34c4de74c80a32f0b3a5216dbf068c7935dd1a695744498c76137c08ce0dc827",
-  "notes": "Company billing: new 'Enter number of trips' option. Type how many trips and the amount, taxes and invoice are calculated for you."
+  "version": "1.12.0",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.12.0/LimoTech-Setup-1.12.0.exe",
+  "sha256": "f280194062dfca543bd2aa9b2565eaeebe62c1f4e9ca84c6046cd37128acbec5",
+  "notes": "Google Drive backup of the monthly statements (Settings \u2192 Google Drive backup) and new \ud83d\udcca Statistics tab: compare months and years for LimoTech drivers, with Import past months (several Fraxion files at once). Private vehicles side shows company billing for now. Installs over the previous version and keeps your data and invoice numbers."
 }
