@@ -1,6 +1,6 @@
 {
-  "version": "1.14.0",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.14.0/LimoTech-Setup-1.14.0.exe",
-  "sha256": "f23cdd5470e6737b6d4cba165f4137c7effcde1938f6ec1fa3d12b8a4040e638",
-  "notes": "Statistics: Private vehicles plate payments by month and year, top companies and plates, same-period year comparison, Excel export (kept separate from LimoTech drivers and company billing)"
+  "version": "1.15.0",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.15.0/LimoTech-Setup-1.15.0.exe",
+  "sha256": "ea5774cfead3de8ad0702544786fab21474db8c2a6a667c3b93a07459b92bced",
+  "notes": "Private Vehicles: optional payment date & time (defaults to Now, 7-day backdate limit for employees, unlimited for admins/supervisors), entered-time audit note on late entries, and admin/supervisor date editing in Plate history."
 }
