@@ -1,6 +1,6 @@
 {
-  "version": "1.15.0",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.15.0/LimoTech-Setup-1.15.0.exe",
-  "sha256": "ea5774cfead3de8ad0702544786fab21474db8c2a6a667c3b93a07459b92bced",
-  "notes": "Private Vehicles: optional payment date & time (defaults to Now, 7-day backdate limit for employees, unlimited for admins/supervisors), entered-time audit note on late entries, and admin/supervisor date editing in Plate history."
+  "version": "1.16.0",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.16.0/LimoTech-Setup-1.16.0.exe",
+  "sha256": "6b1395269dce18b99b4db965aca24562be75d3421e2f92f604e8fa64ba29233f",
+  "notes": "Private Vehicles: change a login's username (Settings > Employee and supervisor logins > Change username / Change my username). The person keeps their password and history and stays signed in. Installs over the previous version and keeps your data and invoice numbers."
 }
