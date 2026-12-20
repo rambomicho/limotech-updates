@@ -1,6 +1,6 @@
 {
-  "version": "1.16.0",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.16.0/LimoTech-Setup-1.16.0.exe",
-  "sha256": "6b1395269dce18b99b4db965aca24562be75d3421e2f92f604e8fa64ba29233f",
-  "notes": "Private Vehicles: change a login's username (Settings > Employee and supervisor logins > Change username / Change my username). The person keeps their password and history and stays signed in. Installs over the previous version and keeps your data and invoice numbers."
+  "version": "1.17.0",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.17.0/LimoTech-Setup-1.17.0.exe",
+  "sha256": "f8f284ba03c8412f4439ee2db2d7523c59accc791cd2eb96c1563650802d0f02",
+  "notes": "Private Vehicles: supervisors and admins can edit a saved payment transaction (Plate history > right-click a payment > Edit transaction): amount, payment method, receipt number and date & time. Employees cannot. Installs over the previous version and keeps your data and invoice numbers."
 }
