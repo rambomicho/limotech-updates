@@ -1,6 +1,6 @@
 {
-  "version": "1.17.1",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.17.1/LimoTech-Setup-1.17.1.exe",
-  "sha256": "2922b10227be2a541c006d6bed9ab2abdcab6dd1146e5469778d82bb34f666e3",
-  "notes": "Private Vehicles: fixes Save doing nothing for + Add company, + Add a vehicle, Edit on a plate, and Change\u2026 under Payment on file. Edit company > Save changes now shows a Saved confirmation. Installs over the previous version and keeps your data and invoice numbers."
+  "version": "1.18.0",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.18.0/LimoTech-Setup-1.18.0.exe",
+  "sha256": "d8e8f6cc970b0313844d279881a56c8a54f63577a0ab46d1d4211a2509f3beab",
+  "notes": "LimoTech 1.18.0 adds Auto-save to VIP Daily, the Private Vehicles Company page, and Settings (saves automatically ~1.5 seconds after edits and when switching dates, navigating away, or closing). Installs over the previous version and keeps your data and invoice numbers."
 }
