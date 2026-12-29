@@ -1,6 +1,6 @@
 {
-  "version": "1.18.0",
-  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.18.0/LimoTech-Setup-1.18.0.exe",
-  "sha256": "d8e8f6cc970b0313844d279881a56c8a54f63577a0ab46d1d4211a2509f3beab",
-  "notes": "LimoTech 1.18.0 adds Auto-save to VIP Daily, the Private Vehicles Company page, and Settings (saves automatically ~1.5 seconds after edits and when switching dates, navigating away, or closing). Installs over the previous version and keeps your data and invoice numbers."
+  "version": "1.18.1",
+  "url": "https://github.com/rambomicho/limotech-updates/releases/download/v1.18.1/LimoTech-Setup-1.18.1.exe",
+  "sha256": "d338cb3303c2dad87acc2a5f8fae18ba79cb845b734d9fdd1d953936bed73854",
+  "notes": "LimoTech 1.18.1 fixes \"Not responding\" freezes in Private Vehicles. Sync now runs in the background and stops when you leave Private Vehicles. Auto-save no longer freezes the window. Installs over the previous version and keeps your data and invoice numbers."
 }
